@@ -1,1 +1,1 @@
-![Mockups](https://github.com/hendrikpawlowski/Praxisprojekt-SS2020-Pawlowski/blob/main/Mockups ohne Titel.png)
+![Mockups](https://github.com/hendrikpawlowski/Praxisprojekt-SS2020-Pawlowski/blob/main/Mockups%20ohne%20Titel.png)
